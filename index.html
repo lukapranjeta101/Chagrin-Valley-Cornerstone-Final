@@ -4159,11 +4159,15 @@
   /**
    * Submit quote/contact forms to FormSubmit (delivers to
    * chagrinvalleycornerstone@gmail.com). Uses AJAX so the
-   * visitor stays on the page; falls back to a native POST
-   * if fetch() isn't available or the network request fails.
+   * visitor stays on the page. Show success only after acceptance;
+   * preserve entered details if delivery cannot be confirmed.
    */
   function sendLeadForm(e, form) {
+    if (!window.fetch || !window.AbortController) return true;
     e.preventDefault();
+
+    var previousError = form.querySelector('.lead-form-error');
+    if (previousError) previousError.remove();
 
     // Honeypot: silently drop bot submissions
     if (form.querySelector('[name="_honey"]').value) return false;
@@ -4181,22 +4185,34 @@
       'formsubmit.co/ajax/'
     );
 
+    var controller = new AbortController();
+    var timeout = setTimeout(function() { controller.abort(); }, 20000);
+
     fetch(ajaxUrl, {
       method: 'POST',
       headers: { 'Accept': 'application/json' },
-      body: new FormData(form)
+      body: new FormData(form),
+      signal: controller.signal
     })
     .then(function(res) {
       if (!res.ok) throw new Error('Network error');
       return res.json();
     })
-    .then(function() {
+    .then(function(data) {
+      if (!data || (data.success !== true && data.success !== 'true')) {
+        throw new Error('Submission not accepted');
+      }
+      clearTimeout(timeout);
       showFormSuccess(form);
     })
     .catch(function() {
-      // Fallback: let the browser do a native form POST
+      clearTimeout(timeout);
       if (submitBtn) { submitBtn.disabled = false; submitBtn.innerHTML = originalLabel; }
-      form.submit();
+      var error = document.createElement('p');
+      error.className = 'lead-form-error';
+      error.setAttribute('role', 'alert');
+      error.textContent = 'We could not confirm your request was received. Your details are still here. Please call (440) 840-3322, or try again.';
+      form.appendChild(error);
     });
 
     return false;
