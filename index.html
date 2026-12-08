@@ -1945,13 +1945,13 @@
 
     <!-- RIGHT: lead-capture quote card -->
     <div class="hero-right">
-      <form class="quote-card" id="heroQuoteForm" action="https://formsubmit.co/chagrinvalleycornerstone@gmail.com" method="POST" onsubmit="return sendLeadForm(event, this)">
-        <!-- FormSubmit config -->
-        <input type="hidden" name="_subject" value="New Quote Request — Hero (Chagrin Valley Cornerstone)">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_source" value="Homepage hero form">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <form class="quote-card" id="heroQuoteForm" action="https://api.web3forms.com/submit" method="POST" onsubmit="return sendLeadForm(event, this)">
+        <!-- Web3Forms config -->
+        <input type="hidden" name="subject" value="New Quote Request — Hero (Chagrin Valley Cornerstone)">
+        <input type="hidden" name="access_key" value="29521fc2-4ebd-4953-b639-0bccf4937f5a">
+        <input type="hidden" name="from_name" value="Chagrin Valley Cornerstone Website">
+        <input type="hidden" name="source" value="Homepage hero form">
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <span class="quote-tag">Free Quote</span>
         <h2 class="quote-title">Get a Quote.</h2>
         <p class="quote-sub">Tell us about your project — Will will call you back personally.</p>
@@ -3966,13 +3966,13 @@
         </ul>
       </div>
       <div>
-        <form class="contact-form reveal reveal-delay-1" id="contactForm" action="https://formsubmit.co/chagrinvalleycornerstone@gmail.com" method="POST" onsubmit="return sendLeadForm(event, this)">
-          <!-- FormSubmit config -->
-          <input type="hidden" name="_subject" value="New Project Inquiry — Contact Form (Chagrin Valley Cornerstone)">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_source" value="Contact section form">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <form class="contact-form reveal reveal-delay-1" id="contactForm" action="https://api.web3forms.com/submit" method="POST" onsubmit="return sendLeadForm(event, this)">
+          <!-- Web3Forms config -->
+          <input type="hidden" name="subject" value="New Project Inquiry — Contact Form (Chagrin Valley Cornerstone)">
+          <input type="hidden" name="access_key" value="29521fc2-4ebd-4953-b639-0bccf4937f5a">
+          <input type="hidden" name="from_name" value="Chagrin Valley Cornerstone Website">
+          <input type="hidden" name="source" value="Contact section form">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="form-row">
             <div class="field">
               <label for="fname">First Name</label>
@@ -4157,8 +4157,8 @@
 
   /* ── Form submit ── */
   /**
-   * Submit quote/contact forms to FormSubmit (delivers to
-   * chagrinvalleycornerstone@gmail.com). Uses AJAX so the
+   * Submit quote/contact forms to the Web3Forms recipient linked
+   * to the access key. Uses AJAX so the
    * visitor stays on the page. Show success only after acceptance;
    * preserve entered details if delivery cannot be confirmed.
    */
@@ -4170,7 +4170,7 @@
     if (previousError) previousError.remove();
 
     // Honeypot: silently drop bot submissions
-    if (form.querySelector('[name="_honey"]').value) return false;
+    if (form.querySelector('[name="botcheck"]').checked) return false;
 
     var submitBtn = form.querySelector('button[type="submit"]');
     var originalLabel = submitBtn ? submitBtn.innerHTML : '';
@@ -4180,10 +4180,7 @@
     }
 
     // AJAX endpoint returns JSON and keeps the user on the page
-    var ajaxUrl = form.action.replace(
-      'formsubmit.co/',
-      'formsubmit.co/ajax/'
-    );
+    var ajaxUrl = form.action;
 
     var controller = new AbortController();
     var timeout = setTimeout(function() { controller.abort(); }, 20000);
@@ -4199,7 +4196,7 @@
       return res.json();
     })
     .then(function(data) {
-      if (!data || (data.success !== true && data.success !== 'true')) {
+      if (!data || data.success !== true) {
         throw new Error('Submission not accepted');
       }
       clearTimeout(timeout);
