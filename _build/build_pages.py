@@ -17,6 +17,7 @@ from content import AREAS, AREA_HUB, SERVICES  # noqa: E402
 SITE = "https://chagrinvalleycornerstone.com"
 BIZ_ID = SITE + "/#business"
 GOOGLE_MAPS = "https://maps.google.com/?cid=884905663314224149"
+GOOGLE_REVIEW = "https://g.page/r/CRVkkykD0UcMEBM/review"
 PHONE_DISPLAY = "(440) 840-3322"
 PHONE_TEL = "+14408403322"
 EMAIL = "chagrinvalleycornerstone@gmail.com"
@@ -58,7 +59,7 @@ def footer():
         <img src="/cvc-logo.png" alt="" width="48" height="48" />
         <div class="wordmark">Chagrin Valley Cornerstone</div>
         <p>General contractor with a licensed architect on staff. Based in Chagrin Falls, OH 44022 and serving the Chagrin Valley since 2013.</p>
-        <p style="margin-top:0.8rem">58 Philomethian St<br>Chagrin Falls, OH 44022<br><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a><br><a href="{GOOGLE_MAPS}" target="_blank" rel="noopener">Find us on Google &rarr;</a></p>
+        <p style="margin-top:0.8rem">58 Philomethian St<br>Chagrin Falls, OH 44022<br><a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a><br><a href="{GOOGLE_MAPS}" target="_blank" rel="noopener">Find us on Google &rarr;</a><br><a href="{GOOGLE_REVIEW}" target="_blank" rel="noopener">Leave a review &rarr;</a></p>
       </div>
       <div>
         <h4>Services</h4>
