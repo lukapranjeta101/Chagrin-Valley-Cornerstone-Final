@@ -15,8 +15,8 @@ SERVICES = [
         "tag": "Home Additions · Chagrin Valley",
         "h1_html": 'Home Additions in <span class="accent">Chagrin Falls, OH</span>',
         "lede": "More room without moving. We design and build additions that look like they were always part of your house, with a licensed architect on our own team from the first sketch to the final trim.",
-        "photo": "addition-after.jpg",
-        "photo_alt": "Two-story colonial after a second-floor addition by Chagrin Valley Cornerstone",
+        "photo": "second-story-addition-after.jpg",
+        "photo_alt": "Two-story home after a second-story addition by Chagrin Valley Cornerstone",
         "quote_intro": "Tell us what you need the extra space for. We'll walk the property with you and talk through what's possible before any numbers go on paper.",
         "body": """
 <h2>Additions Designed and Built by One Team</h2>
@@ -24,8 +24,8 @@ SERVICES = [
 <p>We do it differently. Chagrin Valley Cornerstone has a <strong>licensed architect on staff</strong>, so the person who designs your addition works alongside the crew that builds it. Design questions get answered on site, not weeks later by email, and the plan is shaped by what it will actually take to build.</p>
 
 <figure>
-  <img src="/assets/img/addition-before.jpg" alt="Single-story cape cod home before its second-floor addition" loading="lazy" width="1200" height="654">
-  <figcaption>Before: a single-story cape. The finished second-floor addition is shown at the top of this page.</figcaption>
+  <img src="/assets/img/second-story-addition-before.jpg" alt="Single-story home before its second-story addition, with the Chagrin Valley Cornerstone yard sign out front" loading="lazy" width="1200" height="904">
+  <figcaption>Before: the same house as a single-story home. The finished two-story addition is shown at the top of this page.</figcaption>
 </figure>
 
 <h2>Types of Additions We Build</h2>
@@ -79,8 +79,8 @@ SERVICES = [
         "tag": "Design-Build · Architect on Staff",
         "h1_html": 'Design-Build With a <span class="accent">Licensed Architect</span> on Staff',
         "lede": "One team designs it and builds it. Our architect is a full member of the Chagrin Valley Cornerstone team, not an outside firm you'll never meet.",
-        "photo": "bath-renovation.jpg",
-        "photo_alt": "Primary bathroom renovation with marble shower and floating oak vanity",
+        "photo": "crew-framing-second-story.jpg",
+        "photo_alt": "Chagrin Valley Cornerstone crew framing the walls of a second-story addition",
         "quote_intro": "Bring an idea, a sketch or just a problem you want solved. We'll start with a conversation and a visit.",
         "body": """
 <h2>What Design-Build Means</h2>
@@ -142,8 +142,7 @@ SERVICES = [
         "tag": "Kitchen Remodeling · Chagrin Valley",
         "h1_html": 'Kitchen Remodeling in <span class="accent">Chagrin Falls, OH</span>',
         "lede": "A kitchen built for the way your family actually cooks and gathers. From cabinet and counter updates to full gut-and-rebuild remodels that open up the floor plan.",
-        "photo": "kitchen-after.jpg",
-        "photo_alt": "Remodeled kitchen by Chagrin Valley Cornerstone",
+        "photo": None,
         "quote_intro": "Tell us what isn't working in your kitchen today. We'll come out, measure, and talk through options at every budget level.",
         "body": """
 <h2>Kitchen Remodels From Refresh to Full Rebuild</h2>
@@ -310,8 +309,8 @@ SERVICES = [
         "tag": "New Home Construction",
         "h1_html": 'Custom Home Builder in <span class="accent">Chagrin Falls, OH</span>',
         "lede": "Ground-up homes designed around how you actually live. Our architect and our builders work as one team, from site planning through the final walkthrough.",
-        "photo": "new-construction.jpg",
-        "photo_alt": "New construction bathroom with gray tile shower, pebble floor and built-in niche",
+        "photo": "second-floor-framing.jpg",
+        "photo_alt": "Interior wall framing on a Chagrin Valley Cornerstone build",
         "quote_intro": "Have a lot, or looking for one? Tell us about the home you have in mind and we'll set up a time to talk.",
         "body": """
 <h2>Custom Homes, Designed and Built In-House</h2>
@@ -366,8 +365,7 @@ SERVICES = [
         "tag": "Decks & Outdoor Living",
         "h1_html": 'Deck Builder in <span class="accent">Chagrin Falls, OH</span>',
         "lede": "Custom decks, patios, pergolas and outdoor kitchens, built with proper footings and framing so they hold up to Ohio freeze-thaw winters.",
-        "photo": "deck-construction.jpg",
-        "photo_alt": "Composite deck under construction with framed joists and finished decking",
+        "photo": None,
         "quote_intro": "Tell us about your yard and how you want to use it. We'll visit, measure and talk through materials and layout.",
         "body": """
 <h2>Outdoor Spaces Built to Last</h2>
@@ -470,8 +468,8 @@ AREAS = [
         "tag": "Solon, Ohio",
         "h1_html": 'General Contractor in <span class="accent">Solon, OH</span>',
         "lede": "Remodeling, additions, basements and decks for Solon homeowners, from a Chagrin Falls contractor with a licensed architect on staff.",
-        "photo": "kitchen-after.jpg",
-        "photo_alt": "Remodeled kitchen by Chagrin Valley Cornerstone",
+        "photo": "shower-tile-install.jpg",
+        "photo_alt": "Marble-look tile going up in a walk-in shower with built-in niches",
         "quote_intro": "Tell us about your Solon home and what you'd like to change. We'll schedule a free visit.",
         "body": """
 <h2>Remodeling and Building in Solon</h2>
@@ -514,8 +512,8 @@ AREAS = [
         "tag": "Pepper Pike, Ohio",
         "h1_html": 'General Contractor in <span class="accent">Pepper Pike, OH</span>',
         "lede": "Additions, whole-home renovations and kitchen and bath remodels for Pepper Pike homes, designed by our in-house architect and built by our own crew.",
-        "photo": "addition-after.jpg",
-        "photo_alt": "Colonial home after a second-floor addition",
+        "photo": "second-story-addition-after.jpg",
+        "photo_alt": "Two-story home after a second-story addition by Chagrin Valley Cornerstone",
         "quote_intro": "Tell us about your Pepper Pike home and your plans. We'll set up a free, no-pressure visit.",
         "body": """
 <h2>Renovations and Additions in Pepper Pike</h2>
@@ -558,8 +556,8 @@ AREAS = [
         "tag": "Moreland Hills, Ohio",
         "h1_html": 'General Contractor in <span class="accent">Moreland Hills, OH</span>',
         "lede": "Custom homes, additions and renovations for Moreland Hills properties, planned around wooded, rolling lots by a team that designs and builds in-house.",
-        "photo": "bath-renovation.jpg",
-        "photo_alt": "Primary bathroom renovation with marble shower and floating oak vanity",
+        "photo": "custom-staircase-railing.jpg",
+        "photo_alt": "New staircase with painted newel posts and black iron balusters",
         "quote_intro": "Tell us about your Moreland Hills property and your project. We'll schedule a visit.",
         "body": """
 <h2>Building and Remodeling in Moreland Hills</h2>
@@ -602,8 +600,8 @@ AREAS = [
         "tag": "Bainbridge Township, Ohio",
         "h1_html": 'General Contractor in <span class="accent">Bainbridge, OH</span>',
         "lede": "Additions, custom homes, decks and remodeling for Bainbridge Township homeowners, from a Chagrin Falls team with an architect on staff.",
-        "photo": "deck-construction.jpg",
-        "photo_alt": "Composite deck under construction",
+        "photo": "roof-tear-off-second-story.jpg",
+        "photo_alt": "Crew removing an old roof to build a second story",
         "quote_intro": "Tell us about your Bainbridge property and what you'd like to build. We'll come out for a free visit.",
         "body": """
 <h2>Building and Remodeling in Bainbridge Township</h2>
@@ -733,8 +731,8 @@ AREAS = [
         "tag": "Gates Mills, Ohio",
         "h1_html": 'General Contractor in <span class="accent">Gates Mills, OH</span>',
         "lede": "Thoughtful renovations, additions and new homes in Gates Mills, with design by our in-house architect and craftsmanship that respects the village's character.",
-        "photo": "addition-after.jpg",
-        "photo_alt": "Colonial home after a second-floor addition",
+        "photo": "second-story-addition-after.jpg",
+        "photo_alt": "Two-story home after a second-story addition by Chagrin Valley Cornerstone",
         "quote_intro": "Tell us about your Gates Mills home and your plans. We'll schedule a visit.",
         "body": """
 <h2>Renovating With Respect for Gates Mills</h2>
@@ -777,8 +775,8 @@ AREA_HUB = {
     "tag": "Where We Work",
     "h1_html": 'Serving the <span class="accent">Chagrin Valley</span>',
     "lede": "Based in Chagrin Falls, we build and remodel homes across the Eastside suburbs and the Chagrin Valley.",
-    "photo": "addition-after.jpg",
-    "photo_alt": "Colonial home after a second-floor addition",
+    "photo": "second-story-addition-after.jpg",
+    "photo_alt": "Two-story home after a second-story addition by Chagrin Valley Cornerstone",
     "quote_intro": "If you're near Chagrin Falls, there's a good chance we can help. Tell us where you are and what you're planning.",
     "body": """
 <h2>Our Home Base: Chagrin Falls</h2>

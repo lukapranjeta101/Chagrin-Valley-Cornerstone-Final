@@ -246,7 +246,7 @@ def page(*, slug, title, description, h1_html, tag, lede, crumbs, photo, photo_a
 <meta property="og:title" content="{e(title)}" />
 <meta property="og:description" content="{e(description)}" />
 <meta property="og:url" content="{canonical}" />
-<meta property="og:image" content="{SITE}/assets/img/{photo or 'addition-after.jpg'}" />
+<meta property="og:image" content="{SITE}/assets/img/{photo or 'second-story-addition-after.jpg'}" />
 <meta property="og:site_name" content="Chagrin Valley Cornerstone" />
 <meta property="og:locale" content="en_US" />
 <meta name="twitter:card" content="summary_large_image" />
