@@ -236,7 +236,7 @@ def page(*, slug, title, description, h1_html, tag, lede, crumbs, photo, photo_a
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>{e(title)}</title>
 <meta name="description" content="{e(description)}" />
-<meta name="theme-color" content="#242a40" />
+<meta name="theme-color" content="#101220" />
 <link rel="canonical" href="{canonical}" />
 <link rel="icon" href="/favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />

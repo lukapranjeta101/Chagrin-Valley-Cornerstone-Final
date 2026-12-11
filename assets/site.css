@@ -1,8 +1,8 @@
 /* Shared styles for service and area pages. Matches the homepage design system. */
 :root {
-  --navy: #242a40;
-  --navy-mid: #2f3652;
-  --navy-light: #3a4366;
+  --navy: #101220;
+  --navy-mid: #1b1e33;
+  --navy-light: #2a2e48;
   --gold: #fdc82f;
   --gold-light: #ffd866;
   --cream: #f8f5f0;
