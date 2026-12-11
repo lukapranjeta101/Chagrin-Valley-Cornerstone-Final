@@ -2,7 +2,53 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://chagrinvalleycornerstone.com/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/service-areas/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/home-additions/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/design-build/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/kitchen-remodeling/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/bathroom-remodeling/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/basement-finishing/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/new-home-construction/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/decks-outdoor-living/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/roofing-siding-windows/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/solon/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/pepper-pike/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/moreland-hills/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/bainbridge/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/orange/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/aurora/</loc>
+  </url>
+  <url>
+    <loc>https://chagrinvalleycornerstone.com/gates-mills/</loc>
   </url>
 </urlset>
