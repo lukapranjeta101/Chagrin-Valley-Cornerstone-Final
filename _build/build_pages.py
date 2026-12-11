@@ -139,7 +139,7 @@ def quote_section(page_label, heading_html, intro):
 def faq_section(faqs, heading):
     items = "\n".join(
         f"""    <details>
-      <summary>{e(q)}</summary>
+      <summary><h3>{e(q)}</h3></summary>
       <p>{a}</p>
     </details>""" for q, a in faqs
     )
