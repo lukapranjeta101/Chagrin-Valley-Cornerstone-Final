@@ -395,11 +395,15 @@ def build_hub():
     ))
 
 
+import datetime
+LASTMOD = datetime.date.today().isoformat()
+
+
 def build_sitemap():
     urls = ["/"] + ["/service-areas/"] + [f"/{s['slug']}/" for s in SERVICES] + [f"/{a['slug']}/" for a in AREAS]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
-        lines.append(f"  <url>\n    <loc>{SITE}{u}</loc>\n  </url>")
+        lines.append(f"  <url>\n    <loc>{SITE}{u}</loc>\n    <lastmod>{LASTMOD}</lastmod>\n  </url>")
     lines.append("</urlset>\n")
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines))

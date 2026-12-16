@@ -31,6 +31,7 @@
 <meta name="twitter:description" content="Licensed, insured general contractor in Chagrin Falls, OH with an architect on staff. Additions, remodeling, decks &amp; new homes since 2013." />
 <meta name="twitter:image" content="https://chagrinvalleycornerstone.com/assets/img/second-story-addition-after.jpg" />
 
+<link rel="preload" as="image" href="assets/img/crew-framing-second-story.jpg" fetchpriority="high" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&display=swap" rel="stylesheet" />
@@ -55,30 +56,136 @@
     "postalCode": "44022",
     "addressCountry": "US"
   },
-  "areaServed": ["Chagrin Falls, OH", "Aurora, OH", "Solon, OH", "Bainbridge, OH", "Gates Mills, OH", "Pepper Pike, OH", "Moreland Hills, OH", "Orange Village, OH"],
+  "areaServed": [
+    "Chagrin Falls, OH",
+    "Aurora, OH",
+    "Solon, OH",
+    "Bainbridge, OH",
+    "Gates Mills, OH",
+    "Pepper Pike, OH",
+    "Moreland Hills, OH",
+    "Orange Village, OH"
+  ],
   "hasMap": "https://maps.google.com/?cid=884905663314224149",
-  "sameAs": ["https://maps.google.com/?cid=884905663314224149"],
+  "sameAs": [
+    "https://maps.google.com/?cid=884905663314224149"
+  ],
   "foundingDate": "2013",
   "priceRange": "$$",
-  "founder": { "@type": "Person", "name": "Will", "jobTitle": "Owner & Operator" },
+  "founder": {
+    "@type": "Person",
+    "name": "William Leonetti",
+    "alternateName": "Will Leonetti",
+    "jobTitle": "Owner"
+  },
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "18:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "14:00" }
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "07:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "08:00",
+      "closes": "14:00"
+    }
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Construction and Remodeling Services",
     "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Home Additions", "url": "https://chagrinvalleycornerstone.com/home-additions/" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Design-Build Construction", "url": "https://chagrinvalleycornerstone.com/design-build/" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Kitchen Remodeling", "url": "https://chagrinvalleycornerstone.com/kitchen-remodeling/" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bathroom Remodeling", "url": "https://chagrinvalleycornerstone.com/bathroom-remodeling/" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Basement Finishing", "url": "https://chagrinvalleycornerstone.com/basement-finishing/" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Home Construction", "url": "https://chagrinvalleycornerstone.com/new-home-construction/" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Decks and Outdoor Living", "url": "https://chagrinvalleycornerstone.com/decks-outdoor-living/" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roofing, Siding and Windows", "url": "https://chagrinvalleycornerstone.com/roofing-siding-windows/" } }
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Home Additions",
+          "url": "https://chagrinvalleycornerstone.com/home-additions/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Design-Build Construction",
+          "url": "https://chagrinvalleycornerstone.com/design-build/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Kitchen Remodeling",
+          "url": "https://chagrinvalleycornerstone.com/kitchen-remodeling/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Bathroom Remodeling",
+          "url": "https://chagrinvalleycornerstone.com/bathroom-remodeling/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Basement Finishing",
+          "url": "https://chagrinvalleycornerstone.com/basement-finishing/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "New Home Construction",
+          "url": "https://chagrinvalleycornerstone.com/new-home-construction/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Decks and Outdoor Living",
+          "url": "https://chagrinvalleycornerstone.com/decks-outdoor-living/"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Roofing, Siding and Windows",
+          "url": "https://chagrinvalleycornerstone.com/roofing-siding-windows/"
+        }
+      }
     ]
-  }
+  },
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "credentialCategory": "license",
+    "name": "Ohio Contractor License #OH-28471"
+  },
+  "knowsAbout": [
+    "Home additions",
+    "Second-story additions",
+    "Design-build construction",
+    "Kitchen remodeling",
+    "Bathroom remodeling",
+    "Basement finishing",
+    "Custom home construction",
+    "Decks",
+    "Roofing",
+    "Siding",
+    "Window replacement"
+  ]
 }
 </script>
 <style>
@@ -2158,11 +2265,11 @@
         <!-- Mini before/after slider -->
         <div class="card-slider" data-card-slider>
           <div class="cs-after">
-            <img src="bath-after.jpg" alt="Finished bathroom remodel with marble-slab shower, frameless glass enclosure, and floating oak vanity" />
+            <img src="assets/img/bath-after.jpg" loading="lazy" decoding="async" width="1200" height="1594" alt="Finished bathroom remodel with marble-slab shower, frameless glass enclosure, and floating oak vanity" />
             <span class="cs-pill cs-pill-after">After</span>
           </div>
           <div class="cs-before" data-cs-before>
-            <img src="bath-before.jpg" alt="Shower walls framed and waterproofed with red membrane before tile" />
+            <img src="assets/img/bath-before.jpg" loading="lazy" decoding="async" width="1200" height="1594" alt="Shower walls framed and waterproofed with red membrane before tile" />
             <span class="cs-pill cs-pill-before">Before</span>
           </div>
           <div class="cs-handle" data-cs-handle>
@@ -2184,11 +2291,11 @@
         <!-- Mini before/after slider -->
         <div class="card-slider" data-card-slider>
           <div class="cs-after">
-            <img src="assets/img/second-story-addition-after.jpg" alt="Two-story home with new blue siding after a second-story addition by Chagrin Valley Cornerstone" />
+            <img src="assets/img/second-story-addition-after.jpg" loading="lazy" decoding="async" width="1200" height="904" alt="Two-story home with new blue siding after a second-story addition by Chagrin Valley Cornerstone" />
             <span class="cs-pill cs-pill-after">After</span>
           </div>
           <div class="cs-before" data-cs-before>
-            <img src="assets/img/second-story-addition-before.jpg" alt="Single-story home before the second-story addition, with the Chagrin Valley Cornerstone yard sign" />
+            <img src="assets/img/second-story-addition-before.jpg" loading="lazy" decoding="async" width="1200" height="904" alt="Single-story home before the second-story addition, with the Chagrin Valley Cornerstone yard sign" />
             <span class="cs-pill cs-pill-before">Before</span>
           </div>
           <div class="cs-handle" data-cs-handle>
@@ -3817,7 +3924,7 @@
         <div class="gallery-label">Second-Floor Framing</div>
       </div>
       <div class="gallery-item gallery-item--b reveal reveal-delay-1">
-        <img src="bathroom-remodel.jpg" alt="Bathroom remodel with herringbone marble tile shower and custom vanity" loading="lazy" />
+        <img src="assets/img/bathroom-remodel.jpg" alt="Bathroom remodel with herringbone marble tile shower and custom vanity" loading="lazy" decoding="async" width="1200" height="1594" />
         <div class="gallery-label">Bathroom Remodel</div>
       </div>
       <div class="gallery-item gallery-item--c reveal reveal-delay-2">
@@ -4013,6 +4120,10 @@
         <p>Yes. We prepare the drawings and handle permits with your local building department as part of the project.</p>
       </details>
       <details class="hfaq-item reveal">
+        <summary><h3>Are you licensed and insured?</h3></summary>
+        <p>Yes. Chagrin Valley Cornerstone is licensed and insured, Ohio contractor #OH-28471.</p>
+      </details>
+      <details class="hfaq-item reveal">
         <summary><h3>Are estimates free?</h3></summary>
         <p>Yes. Will comes out, looks at the space and gives you an honest, no-pressure estimate. Call or text <a href="tel:+14408403322">(440) 840-3322</a> or use the <a href="#contact">quote form</a>, and we will get back to you within one business day.</p>
       </details>
@@ -4061,6 +4172,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes. We prepare the drawings and handle permits with your local building department as part of the project."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are you licensed and insured?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Chagrin Valley Cornerstone is licensed and insured, Ohio contractor #OH-28471."
       }
     },
     {
