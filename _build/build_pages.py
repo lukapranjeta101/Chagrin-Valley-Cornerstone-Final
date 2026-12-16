@@ -255,6 +255,20 @@ def page(*, slug, title, description, h1_html, tag, lede, crumbs, photo, photo_a
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/assets/site.css" />
 {ld(schema)}
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S3YTGW64PJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-S3YTGW64PJ');
+  document.addEventListener('click', function (e) {{
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+    if (!a) return;
+    var isTel = a.getAttribute('href').indexOf('tel:') === 0;
+    gtag('event', isTel ? 'phone_click' : 'email_click', {{ link_url: a.getAttribute('href'), page_path: location.pathname }});
+  }});
+</script>
 </head>
 <body>
 {nav()}

@@ -24,6 +24,7 @@ function sendLeadForm(e, form) {
     .then(function (data) {
       if (!data || data.success !== true) throw new Error('Submission not accepted');
       clearTimeout(timeout);
+      if (window.gtag) gtag('event', 'generate_lead', { form_id: form.id || 'lead-form', page_path: location.pathname });
       var done = document.createElement('div');
       done.className = 'form-success';
       done.setAttribute('role', 'status');
