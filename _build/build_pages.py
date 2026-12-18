@@ -39,10 +39,11 @@ def nav():
       <span><span class="wordmark">Chagrin Valley Cornerstone</span><span class="sub">General Contractor · Chagrin Falls, OH</span></span>
     </a>
     <ul class="nav-links">
-      <li><a href="/#services">Services</a></li>
+      <li><a href="/services/">Services</a></li>
       <li><a href="/service-areas/">Service Areas</a></li>
-      <li><a href="/#work">Our Work</a></li>
-      <li><a href="/#about">About</a></li>
+      <li><a href="/our-work/">Our Work</a></li>
+      <li><a href="/reviews/">Reviews</a></li>
+      <li><a href="/about/">About</a></li>
     </ul>
     <a href="tel:{PHONE_TEL}" class="nav-cta">Call {PHONE_DISPLAY}</a>
   </div>
@@ -77,10 +78,11 @@ def footer():
       <div>
         <h4>Company</h4>
         <ul>
-          <li><a href="/#about">Our Story</a></li>
-          <li><a href="/#work">Portfolio</a></li>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/services/">All Services</a></li>
+          <li><a href="/our-work/">Our Work</a></li>
+          <li><a href="/reviews/">Reviews</a></li>
           <li><a href="/#process">Our Process</a></li>
-          <li><a href="/#testimonials">Reviews</a></li>
           <li><a href="/#contact">Contact</a></li>
         </ul>
       </div>
@@ -214,7 +216,7 @@ def sidebar(current_slug):
 
 def page(*, slug, title, description, h1_html, tag, lede, crumbs, photo, photo_alt,
          body_html, faqs, faq_heading, related_heading, related_links, quote_label,
-         quote_heading_html, quote_intro, schema_main):
+         quote_heading_html, quote_intro, schema_main, wide=False):
     canonical = f"{SITE}/{slug}/"
     graph = [schema_main, breadcrumb_schema(crumbs)]
     if faqs:
@@ -300,11 +302,11 @@ def page(*, slug, title, description, h1_html, tag, lede, crumbs, photo, photo_a
 
 <main>
 <section class="content">
-  <div class="container layout">
+  <div class="container {'layout-wide' if wide else 'layout'}">
     <article class="prose">
 {body_html}
     </article>
-  {sidebar(slug)}
+  {'' if wide else sidebar(slug)}
   </div>
 </section>
 
@@ -338,7 +340,7 @@ def write(slug, content):
 
 
 def build_service(s):
-    crumbs = [("Home", "/"), ("Services", "/#services"), (s["short"], f"/{s['slug']}/")]
+    crumbs = [("Home", "/"), ("Services", "/services/"), (s["short"], f"/{s['slug']}/")]
     schema_main = {
         "@type": "Service",
         "@id": f"{SITE}/{s['slug']}/#service",
@@ -414,7 +416,7 @@ LASTMOD = datetime.date.today().isoformat()
 
 
 def build_sitemap():
-    urls = ["/"] + ["/service-areas/"] + [f"/{s['slug']}/" for s in SERVICES] + [f"/{a['slug']}/" for a in AREAS]
+    urls = ["/", "/about/", "/services/", "/our-work/", "/reviews/", "/service-areas/"] + [f"/{s['slug']}/" for s in SERVICES] + [f"/{a['slug']}/" for a in AREAS]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
         lines.append(f"  <url>\n    <loc>{SITE}{u}</loc>\n    <lastmod>{LASTMOD}</lastmod>\n  </url>")
@@ -430,4 +432,6 @@ if __name__ == "__main__":
     for a in AREAS:
         build_area(a)
     build_hub()
+    import extra_pages
+    extra_pages.build_all(sys.modules[__name__])
     build_sitemap()

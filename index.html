@@ -1435,6 +1435,8 @@
     padding-top: 2rem;
   }
   .reviews-more { text-align: center; margin-top: 2.4rem; }
+  .page-more { margin-top: 1.6rem; }
+  .page-more a { color: var(--navy); font-weight: 600; letter-spacing: 0.04em; text-decoration: none; border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
   .reviews-more a { color: var(--gold-light); font-weight: 600; letter-spacing: 0.04em; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
   .reviews-more a:hover { color: var(--gold); }
   .reviews-sep { color: rgba(255,255,255,0.35); margin: 0 1rem; }
@@ -2024,11 +2026,11 @@
       </span>
     </a>
     <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#services">Services</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/services/">Services</a></li>
       <li><a href="/service-areas/">Service Areas</a></li>
-      <li><a href="#work">Our Work</a></li>
-      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="/our-work/">Our Work</a></li>
+      <li><a href="/reviews/">Reviews</a></li>
     </ul>
     <a href="#contact" class="nav-cta">Talk to Will</a>
     <button class="hamburger" id="menuBtn" aria-label="Menu">
@@ -2040,11 +2042,11 @@
 <!-- Mobile Nav -->
 <div id="mobile-nav">
   <button class="mobile-close" id="closeBtn">✕</button>
-  <a href="#about"        onclick="closeMobileNav()">About</a>
-  <a href="#services"     onclick="closeMobileNav()">Services</a>
+  <a href="/about/">About</a>
+  <a href="/services/">Services</a>
   <a href="/service-areas/">Service Areas</a>
-  <a href="#work"         onclick="closeMobileNav()">Our Work</a>
-  <a href="#testimonials" onclick="closeMobileNav()">Reviews</a>
+  <a href="/our-work/">Our Work</a>
+  <a href="/reviews/">Reviews</a>
   <a href="#contact"      onclick="closeMobileNav()">Talk to Will</a>
 </div>
 
@@ -2227,9 +2229,10 @@
       <div class="about-images reveal">
         <img
           class="about-img-main"
-          src="assets/img/stair-opening-framing.jpg"
-          alt="Chagrin Valley Cornerstone crew framing a new stair opening"
-          style="object-position:center 12%"
+          src="assets/img/will-owner-truck-office.jpg"
+          alt="Will, owner of Chagrin Valley Cornerstone, standing by the company truck outside the office"
+          width="1400" height="1054"
+          style="object-position:70% center"
           loading="lazy"
         />
         <img
@@ -2259,6 +2262,7 @@
         <p class="reveal reveal-delay-3" style="color:#8a7a6a; font-size:0.85rem; font-style:italic;">
           — Will, Owner &amp; Operator, Chagrin Valley Cornerstone
         </p>
+        <p class="page-more reveal reveal-delay-3"><a href="/about/">Read our full story &rarr;</a></p>
       </div>
     </div>
   </div>
@@ -4000,6 +4004,7 @@
       </div>
     </div>
 
+    <p class="page-more reveal" style="text-align:center"><a href="/our-work/">See all project photos &rarr;</a></p>
   </div>
 </section>
 
@@ -4100,7 +4105,7 @@
         </div>
       </div>
     </div>
-    <p class="reviews-more reveal"><a href="https://maps.google.com/?cid=884905663314224149" target="_blank" rel="noopener">Read all our reviews on Google &rarr;</a><span class="reviews-sep">&middot;</span><a href="https://g.page/r/CRVkkykD0UcMEBM/review" target="_blank" rel="noopener">Worked with us? Leave a review &rarr;</a></p>
+    <p class="reviews-more reveal"><a href="/reviews/">Read more client reviews &rarr;</a><span class="reviews-sep">&middot;</span><a href="https://g.page/r/CRVkkykD0UcMEBM/review" target="_blank" rel="noopener">Worked with us? Leave a review &rarr;</a></p>
   </div>
 </section>
 
@@ -4332,10 +4337,11 @@
       <div class="footer-col">
         <h4>Company</h4>
         <ul>
-          <li><a href="#about">Our Story</a></li>
-          <li><a href="#work">Portfolio</a></li>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/services/">All Services</a></li>
+          <li><a href="/our-work/">Our Work</a></li>
           <li><a href="#process">Our Process</a></li>
-          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="/reviews/">Reviews</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
