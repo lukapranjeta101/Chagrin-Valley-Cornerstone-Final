@@ -269,3 +269,8 @@ a { color: inherit; }
 .review-card footer { display: flex; flex-direction: column; font-size: 0.9rem; }
 .review-card footer span { color: var(--gray-text); font-size: 0.82rem; }
 @media (max-width: 600px) { .rating-links { margin-left: 0; } }
+
+/* Social links */
+.social-links { display: flex; gap: 0.6rem; margin-top: 1rem; }
+.social-links a { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,0.08); color: #fff; transition: background .2s, color .2s; }
+.social-links a:hover { background: var(--gold); color: #0f1220; }
